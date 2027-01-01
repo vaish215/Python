@@ -7,6 +7,7 @@ product_details.update(ram='8gb',storage='12gb')
 product_details.update(pname='mobile')
 print(product_details)
 
+
 #fromkeys
 students = ['vaish','sakii','ganesh','aish']
 marks = dict.fromkeys(students,0)
