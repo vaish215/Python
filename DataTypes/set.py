@@ -114,3 +114,38 @@ product.add("Laptop Bag")
 print(product)
 
 
+email = {"vaibhav@gmail.com","rahul@gmail","pavangmail.com",
+         "rajgmail.com","h@gmail.com","rahul567@gmail.com",
+         "harish89@gmail.com"}
+
+#WAP to iterate all emails from set
+for i in email:
+    print(i)
+
+#WAP to count total number of emails in given set??
+count = 0
+for mail in email:
+    count += 1
+print(count)
+
+#WAP to print emails without @
+for mail in email:
+    if "@" not in mail:
+        print(mail)
+
+#WAP to print set of valid email and list of invalid email
+valid_email = set()
+invalid_emial = []
+for mail in email:
+    if mail.endswith("@gmail.com") :
+        valid_email.add(mail)
+    else:
+        invalid_emial.append(mail)
+print("Valid Emails :",valid_email)
+print("Invalid Emails :",invalid_emial)
+
+
+
+
+
+
